@@ -1,11 +1,9 @@
 # Riya Pandey — Portfolio
 
-Free static site. No dependencies, build steps, or paid services.
+Static HTML/CSS/JavaScript, no installation or build required. Upload all files at the repository root of `riyapandey07.github.io` and commit to main. Keep existing GitHub Pages settings (main, root). Upload `photo.jpg` separately if desired; retain any existing photo when replacing files.
 
-1. Create a public GitHub repository named `riyapandey07.github.io`.
-2. Upload index.html, style.css, script.js, favicon.svg, resume.pdf and .nojekyll to the repository root (not a containing folder). Commit to main.
-3. Open Settings > Pages > Build and deployment. Select Deploy from a branch, main, / (root), Save.
-4. After deployment succeeds, visit https://riyapandey07.github.io/.
-5. To add your professional portrait, upload a JPEG named `photo.jpg` to the same root. The initials are automatically replaced. Recommended: landscape or square image, at least 800 pixels wide, with your face near the upper center. Until then initials are displayed.
-
-The public résumé has the phone number removed; email remains. Verify that you want the email public before publishing. Case studies are résumé-based, with conceptual diagrams. The data validation example uses synthetic records and is implemented in browser JavaScript. Update text in index.html and styles in style.css directly on GitHub, then commit changes. No external services are needed for site functionality.
+- `resume.pdf` is the original uploaded PDF, unchanged. It includes personal contact information: review before publishing publicly.
+- `games.js` implements Snake and Memory Match; scores are stored in the visitor's browser.
+- `script.js` implements theme, navigation and Data Quality Lab with editable CSV and issue export. Use synthetic data; processing stays in the browser.
+- Projects are newly created AI-assisted portfolio prototypes. Review, understand and customize the source before presenting them as your own work.
+- Verify the existing LinkedIn and research links before sharing publicly.
